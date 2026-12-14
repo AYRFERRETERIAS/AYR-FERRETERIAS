@@ -1225,7 +1225,7 @@ export const products = [
   },
   {
     id: 128,
-    price: 339900,
+    price: 316900,
     codigoAyr: "10015695",
     title: "Nivel Láser Autonivelante 360° Bremen 7287",
     description: "Posee 3 planos autonivelantes que ofrecen la posibilidad de nivelar o realizar verificaciones sobre superficies horizontales y verticales en simultáneo. Esto permite reducir el tiempo requerido para hacer el trabajo. Líneas Láser color rojo de alta luminosidad, para una correcta visualización tanto en interior como en exterior. Ideal para trabajos de construcción, carpintería, electricidad, y todo tipo de instalaciones que requieran de un alto nivel de precisión. Gran versatilidad gracias a su selector de planos, que permite encenderlos de manera individual, dual, o los 3 en simultáneo, variando la intensidad del láser.",
@@ -2714,7 +2714,7 @@ export const products = [
   },
   {
     id: 281,
-    price: 8349,
+    price: 9309,
     codigoAyr: "10015871",
     title: "Veneno Manchester Fluido 350cc",
     description: "Fluido antiseptico y desinfectante, compuestos de amonio cuaternario. Mata el 99% de virus, bacterias y hongos. Uso veterinario.",
@@ -2804,7 +2804,7 @@ export const products = [
   },
   {
     id: 290,
-    price: 18590,
+    price: 19990,
     codigoAyr: "10015905",
     title: "Veneno Manchester Fluido 700cc",
     description: "Fluido antiseptico y desinfectante, compuestos de amonio cuaternario. Mata el 99% de virus, bacterias y hongos. Uso veterinario.",
@@ -2834,7 +2834,7 @@ export const products = [
   },
   {
     id: 293,
-    price: 6549,
+    price: 7319,
     codigoAyr: "10020233",
     title: "Veneno Fluido Triunfo 500cc",
     description: "Fluido desinfectante de uso general.",
@@ -2844,7 +2844,7 @@ export const products = [
   },
   {
     id: 294,
-    price: 785,
+    price: 812,
     codigoAyr: "10020231",
     title: "Veneno Super Flow x 15cc (Sachet)",
     description: "Insecticida liquido concentrado derribante, protege el hogar contra todo tipo de insectos.",
