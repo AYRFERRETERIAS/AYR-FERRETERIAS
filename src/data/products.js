@@ -11,7 +11,7 @@ export const categories = [
 export const products = [
   {
     id: 1,
-    price: 9169,
+    price: 9719,
     codigoAyr: "10022313",
     title: "Pintura Látex Interior-Exterior RioPint Blanca 1L",
     description: "Pintura de excelente poder cubritivo y terminación mate. Lavable y anti-hongos.",
@@ -21,7 +21,7 @@ export const products = [
   },
   {
     id: 2,
-    price: 17490,
+    price: 19190,
     codigoAyr: "10022688",
     title: "Pintura Látex Interior-Exterior RioPint Blanca 4L",
     description: "Pintura de excelente poder cubritivo y terminación mate. Lavable y anti-hongos.",
@@ -31,7 +31,7 @@ export const products = [
   },
   {
     id: 3,
-    price: 39990,
+    price: 43990,
     codigoAyr: "10022689",
     title: "Pintura Látex Interior-Exterior RioPint Blanca 10L",
     description: "Pintura de excelente poder cubritivo y terminación mate. Lavable y anti-hongos.",
@@ -41,7 +41,7 @@ export const products = [
   },
   {
     id: 4,
-    price: 78790,
+    price: 86690,
     codigoAyr: "10022690",
     title: "Pintura Látex Interior-Exterior RioPint Blanca 20L",
     description: "Pintura de excelente poder cubritivo y terminación mate. Lavable y anti-hongos.",
@@ -51,7 +51,7 @@ export const products = [
   }, 
   {
     id: 5,
-    price: 5489,
+    price: 6039,
     codigoAyr: "10022761",
     title: "Fijador Sellador RIoPint 1L",
     description: "El Sellador Fijador Al Agua es ideal para preparar paredes interiores y exteriores. Este sellador al agua concentrado sella, fija y uniforma la absorción de las superficies, facilitando la aplicación de la pintura de terminación y mejorando la adherencia en zonas entizadas o sobre materiales poco firmes. Con un acabado de preparación de la superficie, ofrece una cobertura aproximada de 15 m²/L y un tiempo de secado de 4 horas con una sola mano. Su base acuosa lo hace de fácil aplicación y no inflamable, garantizando seguridad y eficiencia. Además, es antihongos, asegurando una protección duradera.",
@@ -61,7 +61,7 @@ export const products = [
   },
   {
     id: 6,
-    price: 12690,
+    price: 13990,
     codigoAyr: "10022762",
     title: "Fijador Sellador RIoPint 4L",
     description: "El Sellador Fijador Al Agua es ideal para preparar paredes interiores y exteriores. Este sellador al agua concentrado sella, fija y uniforma la absorción de las superficies, facilitando la aplicación de la pintura de terminación y mejorando la adherencia en zonas entizadas o sobre materiales poco firmes. Con un acabado de preparación de la superficie, ofrece una cobertura aproximada de 15 m²/L y un tiempo de secado de 4 horas con una sola mano. Su base acuosa lo hace de fácil aplicación y no inflamable, garantizando seguridad y eficiencia. Además, es antihongos, asegurando una protección duradera.",
@@ -71,7 +71,7 @@ export const products = [
   },
   {
     id: 7,
-    price: 31990,
+    price: 35190,
     codigoAyr: "10022763",
     title: "Fijador Sellador RIoPint 10L",
     description: "El Sellador Fijador Al Agua es ideal para preparar paredes interiores y exteriores. Este sellador al agua concentrado sella, fija y uniforma la absorción de las superficies, facilitando la aplicación de la pintura de terminación y mejorando la adherencia en zonas entizadas o sobre materiales poco firmes. Con un acabado de preparación de la superficie, ofrece una cobertura aproximada de 15 m²/L y un tiempo de secado de 4 horas con una sola mano. Su base acuosa lo hace de fácil aplicación y no inflamable, garantizando seguridad y eficiencia. Además, es antihongos, asegurando una protección duradera.",
@@ -81,7 +81,7 @@ export const products = [
   },
   {
     id: 9,
-    price: 4429,
+    price: 4879,
     codigoAyr: "10022695",
     title: "Enduido Iterior RioPint 1L",
     description: "Riopint Enduído interior es un producto especialmente diseñado para corregir imperfecciones en paredes. Rellena fisuras, poros y grietas, posibilitando una terminación uniforme y perfectamente lisa. Su consistencia homogénea y cremosa permite una fácil aplicación, evitando irregularidades y grumos al momento de realizar retoques. De gran adherencia, rápido secado y excelente lijabilidad. Casablanca Enduído Exterior: Recomendado en superficies exteriores de mampostería o revoque.",
@@ -91,7 +91,7 @@ export const products = [
   },
   {
     id: 10,
-    price: 15290,
+    price: 16890,
     codigoAyr: "10022696",
     title: "Enduido Iterior RioPint 4L",
     description: "Riopint Enduído interior es un producto especialmente diseñado para corregir imperfecciones en paredes. Rellena fisuras, poros y grietas, posibilitando una terminación uniforme y perfectamente lisa. Su consistencia homogénea y cremosa permite una fácil aplicación, evitando irregularidades y grumos al momento de realizar retoques. De gran adherencia, rápido secado y excelente lijabilidad. Casablanca Enduído Exterior: Recomendado en superficies exteriores de mampostería o revoque.",
@@ -101,7 +101,7 @@ export const products = [
   },
   {
     id: 11,
-    price: 32990,
+    price: 36290,
     codigoAyr: "10022697",
     title: "Enduido Iterior RioPint 10L",
     description: "Riopint Enduído interior es un producto especialmente diseñado para corregir imperfecciones en paredes. Rellena fisuras, poros y grietas, posibilitando una terminación uniforme y perfectamente lisa. Su consistencia homogénea y cremosa permite una fácil aplicación, evitando irregularidades y grumos al momento de realizar retoques. De gran adherencia, rápido secado y excelente lijabilidad. Casablanca Enduído Exterior: Recomendado en superficies exteriores de mampostería o revoque.",
@@ -111,7 +111,7 @@ export const products = [
   },
   {
     id: 12,
-    price: 59990,
+    price: 65990,
     codigoAyr: "10022698",
     title: "Enduido Iterior RioPint 20L",
     description: "Riopint Enduído interior es un producto especialmente diseñado para corregir imperfecciones en paredes. Rellena fisuras, poros y grietas, posibilitando una terminación uniforme y perfectamente lisa. Su consistencia homogénea y cremosa permite una fácil aplicación, evitando irregularidades y grumos al momento de realizar retoques. De gran adherencia, rápido secado y excelente lijabilidad. Casablanca Enduído Exterior: Recomendado en superficies exteriores de mampostería o revoque.",
@@ -121,7 +121,7 @@ export const products = [
   },  
   { 
     id: 13,
-    price: 6139,
+    price: 6629,
     codigoAyr: "10022711",
     title: "Esmalte Sintetico Riolux 3 en 1 Convertidor Oxido 1/4L    NEGRO BRILLANTE",
     description: "Esmalte sintetico 3 en 1 RioPint Elaborado con resinas alquídicas de altísima calidad que le proporsionan al recubrimiento un inigualable brillo. Excelente nivelación y una máxima resistencia a los agentes atmosféricos. Formulado con aditivos especiales que previenen e inactivan la acción corrosiva. Es además un producto perfecto como promotor de adhesión para hierro y madera.",
@@ -131,7 +131,7 @@ export const products = [
   },
   { 
     id: 14,
-    price: 9059,
+    price: 9779,
     codigoAyr: "10022712",
     title: "Esmalte Sintetico Riolux 3 en 1 Convertidor Oxido 1/2L    NEGRO BRILLANTE",
     description: "Esmalte sintetico 3 en 1 RioPint Elaborado con resinas alquídicas de altísima calidad que le proporsionan al recubrimiento un inigualable brillo. Excelente nivelación y una máxima resistencia a los agentes atmosféricos. Formulado con aditivos especiales que previenen e inactivan la acción corrosiva. Es además un producto perfecto como promotor de adhesión para hierro y madera.",
@@ -141,7 +141,7 @@ export const products = [
   },
   {
       id: 15,
-    price: 14990,
+    price: 16190,
     codigoAyr: "10022713",
     title: "Esmalte Sintetico Riolux 3 en 1 Convertidor Oxido 1L NEGRO BRILLANTE",
     description: "Esmalte sintetico 3 en 1 RioPint Elaborado con resinas alquídicas de altísima calidad que le proporsionan al recubrimiento un inigualable brillo. Excelente nivelación y una máxima resistencia a los agentes atmosféricos. Formulado con aditivos especiales que previenen e inactivan la acción corrosiva. Es además un producto perfecto como promotor de adhesión para hierro y madera.",
@@ -151,7 +151,7 @@ export const products = [
   },
   { 
     id: 16,
-    price: 54290,
+    price: 58590,
     codigoAyr: "10022714",
     title: "Esmalte Sintetico Riolux 3 en 1 Convertidor Oxido 4L NEGRO BRILLANTE",
     description: "Esmalte sintetico 3 en 1 RioPint Elaborado con resinas alquídicas de altísima calidad que le proporsionan al recubrimiento un inigualable brillo. Excelente nivelación y una máxima resistencia a los agentes atmosféricos. Formulado con aditivos especiales que previenen e inactivan la acción corrosiva. Es además un producto perfecto como promotor de adhesión para hierro y madera.",
@@ -161,7 +161,7 @@ export const products = [
   },
   { 
       id: 17,
-    price: 6729,
+    price: 7269,
     codigoAyr: "10022699",
     title: "Esmalte Sintetico Riolux 3 en 1 Convertidor Oxido 1/4L BLANCO BRILLANTE",
     description: "Esmalte sintetico 3 en 1 RioPint Elaborado con resinas alquídicas de altísima calidad que le proporsionan al recubrimiento un inigualable brillo. Excelente nivelación y una máxima resistencia a los agentes atmosféricos. Formulado con aditivos especiales que previenen e inactivan la acción corrosiva. Es además un producto perfecto como promotor de adhesión para hierro y madera.",
@@ -171,7 +171,7 @@ export const products = [
   },
   { 
     id: 18,
-    price: 10190,
+    price: 10990,
     codigoAyr: "10022700",
     title: "Esmalte Sintetico Riolux 3 en 1 Convertidor Oxido 1/2L BLANCO BRILLANTE",
     description: "Esmalte sintetico 3 en 1 RioPint Elaborado con resinas alquídicas de altísima calidad que le proporsionan al recubrimiento un inigualable brillo. Excelente nivelación y una máxima resistencia a los agentes atmosféricos. Formulado con aditivos especiales que previenen e inactivan la acción corrosiva. Es además un producto perfecto como promotor de adhesión para hierro y madera.",
@@ -181,7 +181,7 @@ export const products = [
   },
   { 
     id: 19,
-    price: 17290,
+    price: 18690,
     codigoAyr: "10022701",
     title: "Esmalte Sintetico Riolux 3 en 1 Convertidor Oxido 1L   BLANCO BRILLANTE",
     description: "Esmalte sintetico 3 en 1 RioPint Elaborado con resinas alquídicas de altísima calidad que le proporsionan al recubrimiento un inigualable brillo. Excelente nivelación y una máxima resistencia a los agentes atmosféricos. Formulado con aditivos especiales que previenen e inactivan la acción corrosiva. Es además un producto perfecto como promotor de adhesión para hierro y madera.",
@@ -191,7 +191,7 @@ export const products = [
   },
   { 
     id: 20,
-    price: 64090,
+    price: 69190,
     codigoAyr: "10022702",
     title: "Esmalte Sintetico Riolux 3 en 1 Convertidor Oxido 4L BLANCO BRILLANTE",
     description: "Esmalte sintetico 3 en 1 RioPint Elaborado con resinas alquídicas de altísima calidad que le proporsionan al recubrimiento un inigualable brillo. Excelente nivelación y una máxima resistencia a los agentes atmosféricos. Formulado con aditivos especiales que previenen e inactivan la acción corrosiva. Es además un producto perfecto como promotor de adhesión para hierro y madera.",
@@ -201,7 +201,7 @@ export const products = [
   },  
   { 
     id: 21,
-    price: 6839,
+    price: 7249,
     codigoAyr: "10022845",
     title: "Membrana Liquida Impermiabilizante 1L Blanco",
     description: "Membrana Impermeabilizante Liquida Base Acuosa. Excelente Flexibilidad y Dilatación ante los cambios de temperatura evitando las fisuras. No Transitable, Protección Térmica en especial el color blanco. Tipo de Superficies a tratar: Muros Medianeros, revoques, carpetas cementicias, baldosas de azotea, fibrocemento, chapas galvanizadas, plásticas, membrana asfáltica. Aplicación con rodillo y/o pinceleta.",
@@ -211,7 +211,7 @@ export const products = [
   }, 
   { 
     id: 22,
-    price: 24790,
+    price: 26290,
     codigoAyr: "10022846",
     title: "Membrana Liquida Impermiabilizante 4L Blanco",
     description: "Membrana Impermeabilizante Liquida Base Acuosa. Excelente Flexibilidad y Dilatación ante los cambios de temperatura evitando las fisuras. No Transitable, Protección Térmica en especial el color blanco. Tipo de Superficies a tratar: Muros Medianeros, revoques, carpetas cementicias, baldosas de azotea, fibrocemento, chapas galvanizadas, plásticas, membrana asfáltica. Aplicación con rodillo y/o pinceleta.",
@@ -221,7 +221,7 @@ export const products = [
   }, 
   { 
     id: 23,
-    price: 57990,
+    price: 61490,
     codigoAyr: "10022847",
     title: "Membrana Liquida Impermiabilizante 10L Blanco",
     description: "Membrana Impermeabilizante Liquida Base Acuosa. Excelente Flexibilidad y Dilatación ante los cambios de temperatura evitando las fisuras. No Transitable, Protección Térmica en especial el color blanco. Tipo de Superficies a tratar: Muros Medianeros, revoques, carpetas cementicias, baldosas de azotea, fibrocemento, chapas galvanizadas, plásticas, membrana asfáltica. Aplicación con rodillo y/o pinceleta.",
@@ -231,7 +231,7 @@ export const products = [
   },
   { 
     id: 24,
-    price: 106900,
+    price: 113900,
     codigoAyr: "10022848",
     title: "Membrana Liquida Impermiabilizante 20L Blanco",
     description: "Membrana Impermeabilizante Liquida Base Acuosa. Excelente Flexibilidad y Dilatación ante los cambios de temperatura evitando las fisuras. No Transitable, Protección Térmica en especial el color blanco. Tipo de Superficies a tratar: Muros Medianeros, revoques, carpetas cementicias, baldosas de azotea, fibrocemento, chapas galvanizadas, plásticas, membrana asfáltica. Aplicación con rodillo y/o pinceleta.",
@@ -241,7 +241,7 @@ export const products = [
   },
   { 
       id: 25,
-    price: 5659,
+    price: 6229,
     codigoAyr: "10022691",
     title: "Barniz Interior Exterior RioPint 1/4L  BRILLANTE",
     description: "PROTEGE Y EMBELLECE TODO TIPO DE MADERAS, Muy Brillante. Deja una película que realza las cualidades de la madera, autonivelante con protección antirrayas.",
@@ -251,7 +251,7 @@ export const products = [
   },
   { 
     id: 26,
-    price: 8159,
+    price: 8969,
     codigoAyr: "10022692",
     title: "Barniz Interior Exterior RioPint 1/2L  BRILLANTE",
     description: "PROTEGE Y EMBELLECE TODO TIPO DE MADERAS, Muy Brillante. Deja una película que realza las cualidades de la madera, autonivelante con protección antirrayas.",
@@ -261,7 +261,7 @@ export const products = [
   },
   { 
     id: 27,
-    price: 12690,
+    price: 13890,
     codigoAyr: "10022693",
     title: "Barniz Interior Exterior RioPint 1L  BRILLANTE",
     description: "PROTEGE Y EMBELLECE TODO TIPO DE MADERAS, Muy Brillante. Deja una película que realza las cualidades de la madera, autonivelante con protección antirrayas.",
@@ -271,7 +271,7 @@ export const products = [
   },
   { 
     id: 28,
-    price: 44590,
+    price: 49090,
     codigoAyr: "10022694",
     title: "Barniz Interior Exterior RioPint 4L  BRILLANTE",
     description: "PROTEGE Y EMBELLECE TODO TIPO DE MADERAS, Muy Brillante. Deja una película que realza las cualidades de la madera, autonivelante con protección antirrayas.",
@@ -311,7 +311,7 @@ export const products = [
   },
   {
     id: 32,
-    price: 49890,
+    price: 52890,
     codigoAyr: "10022772",
     title: "Pintura Al Agua Para Piscina Pileta Riopint 4 Lts",
     description: "De fácil aplicación y diluíble con agua,Excelente adherencia,Buen poder Cubritivo,Resistencia a los hongos, mohos y algas",
@@ -1315,7 +1315,7 @@ export const products = [
   },
   {
     id: 138,
-    price: 113900,
+    price: 119900,
     codigoAyr: "7105087",
     title: "Minitorno Gamma 130W Maletín Kit 119 Piezas",
     description: "El Minitorno Gamma de 130W y 220V es la herramienta perfecta para tus proyectos de bricolaje y trabajos de precisión. Con su potente motor de 130W, podrás realizar tareas de lijado, pulido, grabado y más con facilidad y rapidez. Gracias a su amplio rango de velocidad, que va desde 8000 hasta 33000 rpm, tendrás el control total para adaptar la velocidad a cada tarea específica y obtener resultados profesionales. Incluye maletín con kit de 119 piezas.",
@@ -1390,7 +1390,7 @@ export const products = [
   },
   {
     id: 146,
-    price: 88890,
+    price: 93490,
     codigoAyr: "7105251",
     title: "Bordeadora Eléctrica Gamma 300W Corte 22cm",
     description: "Bordeadora de césped Gamma G3079AR 300W 220V. Producto diseñado para uso doméstico, para bordear y cortar el césped en espacios pequeños. Fácil de transportar, cómoda con apoyo de muñeca para su mejor manejo. Incluye protector de seguridad, empuñadura oval y eje curvo. Corte de 22cm.",
