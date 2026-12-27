@@ -281,7 +281,7 @@ export const products = [
   },            
   {
     id: 29,
-    price: 6499,
+    price: 7079,
     codigoAyr: "10018938",
     title: "Aerosoles Pintura kuwait convertidor 3-1 225cm3",
     description: "Protege contra la corrosión, neutraliza el óxido existente y otorga terminación estética en un solo paso.",
@@ -291,7 +291,7 @@ export const products = [
   },
   {
     id: 30,
-    price: 12190,
+    price: 13290,
     codigoAyr: "10018960",
     title: "Aerosoles Pintura kuwait fluo 225cm3",
     description: "Protege contra la corrosión, neutraliza el óxido existente y otorga terminación estética en un solo paso.",
@@ -301,7 +301,7 @@ export const products = [
   },
   {
     id: 31,
-    price: 9899,
+    price: 10790,
     codigoAyr: "10018965",
     title: "Aerosoles Pintura kuwait Metalizado 225cm3",
     description: "Protege contra la corrosión, neutraliza el óxido existente y otorga terminación estética en un solo paso.",
@@ -357,7 +357,7 @@ export const products = [
   },
   {
     id: 38,
-    price: 28490,
+    price: 29890,
     codigoAyr: "10021533",
     title: "Cerradura Prive 210",
     description: "Cerraduras Prive es una marca argentina líder con más de 90 años de trayectoria. Sus productos se destacan por su alta resistencia, durabilidad y excelente relación costo-beneficio.",
@@ -366,7 +366,7 @@ export const products = [
   },
   {
     id: 39,
-    price: 39090,
+    price: 42090,
     codigoAyr: "10021535",
     title: "Cerradura Prive 212",
     description: "Cerraduras Prive es una marca argentina líder con más de 90 años de trayectoria. Sus productos se destacan por su alta resistencia, durabilidad y excelente relación costo-beneficio.",
@@ -375,7 +375,7 @@ export const products = [
   },
   {
     id: 40,
-    price: 53090,
+    price: 55690,
     codigoAyr: "10021537",
     title: "Cerradura Prive 214",
     description: "Cerraduras Prive es una marca argentina líder con más de 90 años de trayectoria. Sus productos se destacan por su alta resistencia, durabilidad y excelente relación costo-beneficio.",
@@ -385,7 +385,7 @@ export const products = [
 
   {
     id: 41,
-    price: 15990,
+    price: 17090,
     codigoAyr: "10019252",
     title: "Caño Awaduct 40mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -395,7 +395,7 @@ export const products = [
   },
   {
     id: 42,
-    price: 7229,
+    price: 7739,
     codigoAyr: "10019253",
     title: "Caño Awaduct 50mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -405,7 +405,7 @@ export const products = [
   },
   {
     id: 43,
-    price: 9319,
+    price: 9969,
     codigoAyr: "10019255",
     title: "Caño Awaduct 63mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -415,7 +415,7 @@ export const products = [
   },
   {
     id: 44,
-    price: 30090,
+    price: 32190,
     codigoAyr: "10019258",
     title: "Caño Awaduct 110mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -425,7 +425,7 @@ export const products = [
   },
   {
     id: 45,
-    price: 1689,
+    price: 1799,
     codigoAyr: "10019221",
     title: "Codo Awaduct 40mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -435,7 +435,7 @@ export const products = [
   },
   {
     id: 46,
-    price: 2349,
+    price: 2519,
     codigoAyr: "10019222",
     title: "Codo Awaduct 50mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -445,7 +445,7 @@ export const products = [
   },
   {
     id: 47,
-    price: 3429,
+    price: 3669,
     codigoAyr: "10019223",
     title: "Codo Awaduct 63mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -455,7 +455,7 @@ export const products = [
   },
   {
     id: 48,
-    price: 6799,
+    price: 7269,
     codigoAyr: "10021702",
     title: "Codo Awaduct 110mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -465,7 +465,7 @@ export const products = [
   },
   {
     id: 49,
-    price: 1689,
+    price: 1799,
     codigoAyr: "10019221",
     title: "Codo 45° Awaduct 40mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -475,7 +475,7 @@ export const products = [
   },
   {
     id: 50,
-    price: 2349,
+    price: 2519,
     codigoAyr: "10019222",
     title: "Codo 45° Awaduct 50mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -485,7 +485,7 @@ export const products = [
   },
   {
     id: 51,
-    price: 3429,
+    price: 3669,
     codigoAyr: "10019223",
     title: "Codo 45° Awaduct 63mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -495,7 +495,7 @@ export const products = [
   },
   {
     id: 52,
-    price: 6259,
+    price: 6689,
     codigoAyr: "10019224",
     title: "Codo 45° Awaduct 110mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -505,7 +505,7 @@ export const products = [
   },
   {
     id: 53,
-    price: 1869,
+    price: 1999,
     codigoAyr: "10022888",
     title: "Curva 90° Awaduct 40mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -515,7 +515,7 @@ export const products = [
   },
   {
     id: 54,
-    price: 2479,
+    price: 2649,
     codigoAyr: "10022889",
     title: "Curva 90° Awaduct 50mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -525,7 +525,7 @@ export const products = [
   },
   {
     id: 55,
-    price: 3999,
+    price: 4279,
     codigoAyr: "10022890",
     title: "Curva 90° Awaduct 63mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -535,7 +535,7 @@ export const products = [
   },
   {
     id: 56,
-    price: 10190,
+    price: 10890,
     codigoAyr: "10022081",
     title: "Curva 90° Awaduct 110mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -545,7 +545,7 @@ export const products = [
   },
   {
     id: 57,
-    price: 2189,
+    price: 2339,
     codigoAyr: "10019233",
     title: "Mango Reparador Awaduct 40mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -555,7 +555,7 @@ export const products = [
   },
   {
     id: 58,
-    price: 2409,
+    price: 2569,
     codigoAyr: "10019234",
     title: "Mango Reparador Awaduct 50mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -565,7 +565,7 @@ export const products = [
   },
   {
     id: 59,
-    price: 2909,
+    price: 3109,
     codigoAyr: "10019235",
     title: "Mango Reparador Awaduct 63mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -575,7 +575,7 @@ export const products = [
   },
   {
     id: 60,
-    price: 6469,
+    price: 6919,
     codigoAyr: "10019232",
     title: "Mango Reparador Awaduct 110mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -585,7 +585,7 @@ export const products = [
   },
   {
     id: 61,
-    price: 19390,
+    price: 20690,
     codigoAyr: "10021698",
     title: "Pileta de Patio Awaduct",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -595,7 +595,7 @@ export const products = [
   },
   {
     id: 62,
-    price: 4089,
+    price: 4379,
     codigoAyr: "10022071",
     title: "Ramal 45° Awaduct 40mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -605,7 +605,7 @@ export const products = [
   },
   {
     id: 63,
-    price: 4979,
+    price: 5329,
     codigoAyr: "10022072",
     title: "Ramal 45° Awaduct 50mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -615,7 +615,7 @@ export const products = [
   },
   {
     id: 64,
-    price: 6779,
+    price: 7259,
     codigoAyr: "10019242",
     title: "Ramal 45° Awaduct 63mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -625,7 +625,7 @@ export const products = [
   },
   {
     id: 65,
-    price: 14290,
+    price: 15290,
     codigoAyr: "10019239",
     title: "Ramal 45° Awaduct 110mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -635,7 +635,7 @@ export const products = [
   },
   {
     id: 66,
-    price: 2829,
+    price: 3029,
     codigoAyr: "10022073",
     title: "Ramal 90° Awaduct 40mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -645,7 +645,7 @@ export const products = [
   },
   {
     id: 67,
-    price: 3459,
+    price: 3699,
     codigoAyr: "10022074",
     title: "Ramal 90° Awaduct 50mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -655,7 +655,7 @@ export const products = [
   },
   {
     id: 68,
-    price: 6449,
+    price: 6899,
     codigoAyr: "10022077",
     title: "Ramal 90° Awaduct 63mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -665,7 +665,7 @@ export const products = [
   },
   {
     id: 69,
-    price: 11390,
+    price: 12190,
     codigoAyr: "10022075",
     title: "Ramal 90° Awaduct 110mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -675,7 +675,7 @@ export const products = [
   },
   {
     id: 70,
-    price: 1089,
+    price: 1169,
     codigoAyr: "10019244",
     title: "Tapa Awaduct 40mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -685,7 +685,7 @@ export const products = [
   },
   {
     id: 71,
-    price: 1769,
+    price: 1899,
     codigoAyr: "10019245",
     title: "Tapa Awaduct 50mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -695,7 +695,7 @@ export const products = [
   },
   {
     id: 72,
-    price: 2869,
+    price: 3069,
     codigoAyr: "10019246",
     title: "Tapa Awaduct 63mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -705,7 +705,7 @@ export const products = [
   },
   {
     id: 73,
-    price: 4849,
+    price: 5189,
     codigoAyr: "10019243",
     title: "Tapa Awaduct 110mm",
     description: "Accesorios con Oring de la reconocida marca Awaduct, la solución ideal para sistemas de desagüe cloacal y pluvial. Fabricado con polipropileno de alta calidad, ofrece durabilidad excepcional y resistencia a la corrosión, asegurando un rendimiento confiable a lo largo del tiempo.",
@@ -715,7 +715,7 @@ export const products = [
   },
   {
     id: 74,
-    price: 11290,
+    price: 11890,
     codigoAyr: "10022587",
     title: "Caño PVC 40mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -725,7 +725,7 @@ export const products = [
   },
   {
     id: 75,
-    price: 14590,
+    price: 15290,
     codigoAyr: "10022588",
     title: "Caño PVC 50mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -735,7 +735,7 @@ export const products = [
   },
   {
     id: 76,
-    price: 15890,
+    price: 16690,
     codigoAyr: "10022589",
     title: "Caño PVC 63mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -745,7 +745,7 @@ export const products = [
   },
   {
     id: 77,
-    price: 33590,
+    price: 35290,
     codigoAyr: "10022586",
     title: "Caño PVC 110mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -755,7 +755,7 @@ export const products = [
   },
   {
     id: 78,
-    price: 756,
+    price: 802,
     codigoAyr: "10019437",
     title: "Codo PVC 40mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -765,7 +765,7 @@ export const products = [
   },
   {
     id: 79,
-    price: 1019,
+    price: 1079,
     codigoAyr: "10019438",
     title: "Codo PVC 50mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -775,7 +775,7 @@ export const products = [
   },
   {
     id: 80,
-    price: 1339,
+    price: 1419,
     codigoAyr: "10019439",
     title: "Codo PVC 63mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -785,7 +785,7 @@ export const products = [
   },
   {
     id: 81,
-    price: 5089,
+    price: 5399,
     codigoAyr: "10019441",
     title: "Codo PVC 110mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -795,7 +795,7 @@ export const products = [
   },
   {
     id: 82,
-    price: 756,
+    price: 802,
     codigoAyr: "10019448",
     title: "Cupla PVC 40mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -805,7 +805,7 @@ export const products = [
   },
   {
     id: 83,
-    price: 955,
+    price: 1009,
     codigoAyr: "10019449",
     title: "Cupla PVC 50mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -815,7 +815,7 @@ export const products = [
   },
   {
     id: 84,
-    price: 1039,
+    price: 1109,
     codigoAyr: "10019450",
     title: "Cupla PVC 63mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -825,7 +825,7 @@ export const products = [
   },
   {
     id: 85,
-    price: 3709,
+    price: 3929,
     codigoAyr: "10019447",
     title: "Cupla PVC 110mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -835,7 +835,7 @@ export const products = [
   },
   {
     id: 86,
-    price: 558,
+    price: 591,
     codigoAyr: "10019480",
     title: "Cupla Reductora PVC 50/40mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -845,7 +845,7 @@ export const products = [
   },
   {
     id: 87,
-    price: 695,
+    price: 739,
     codigoAyr: "10019481",
     title: "Cupla Reductora PVC 50/63mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -855,7 +855,7 @@ export const products = [
   },
   {
     id: 88,
-    price: 1029,
+    price: 1089,
     codigoAyr: "10019482",
     title: "Cupla Reductora PVC 63/40mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -865,7 +865,7 @@ export const products = [
   },
   {
     id: 89,
-    price: 3069,
+    price: 3469,
     codigoAyr: "10019479",
     title: "Cupla Reductora PVC 110/63mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -875,7 +875,7 @@ export const products = [
   },
   {
     id: 90,
-    price: 1139,
+    price: 1209,
     codigoAyr: "10019453",
     title: "Curva 45° PVC 40mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -885,7 +885,7 @@ export const products = [
   },
   {
     id: 91,
-    price: 1629,
+    price: 1729,
     codigoAyr: "10019454",
     title: "Curva 45° PVC 50mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -895,7 +895,7 @@ export const products = [
   },
   {
     id: 92,
-    price: 1639,
+    price: 1849,
     codigoAyr: "10019455",
     title: "Curva 45° PVC 63mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -905,7 +905,7 @@ export const products = [
   },
   {
     id: 93,
-    price: 7099,
+    price: 7519,
     codigoAyr: "10019452",
     title: "Curva 45° PVC 110mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -915,7 +915,7 @@ export const products = [
   },
   {
     id: 94,
-    price: 1139,
+    price: 1209,
     codigoAyr: "10019458",
     title: "Curva 90° PVC 40mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -925,7 +925,7 @@ export const products = [
   },
   {
     id: 95,
-    price: 1869,
+    price: 1979,
     codigoAyr: "10019459",
     title: "Curva 90° PVC 50mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -935,7 +935,7 @@ export const products = [
   },
   {
     id: 96,
-    price: 2259,
+    price: 2389,
     codigoAyr: "10019460",
     title: "Curva 90° PVC 63mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -945,7 +945,7 @@ export const products = [
   },
   {
     id: 97,
-    price: 8609,
+    price: 9129,
     codigoAyr: "10019457",
     title: "Curva 90° PVC 110mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -955,7 +955,7 @@ export const products = [
   },
   {
     id: 98,
-    price: 6849,
+    price: 7259,
     codigoAyr: "10019461",
     title: "Pileta de Patio PVC",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -965,7 +965,7 @@ export const products = [
   },
   {
     id: 99,
-    price: 1809,
+    price: 2049,
     codigoAyr: "10019467",
     title: "Ramal 45° PVC 40mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -975,7 +975,7 @@ export const products = [
   },
   {
     id: 100,
-    price: 2429,
+    price: 2749,
     codigoAyr: "10019468",
     title: "Ramal 45° PVC 50mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -985,7 +985,7 @@ export const products = [
   },
   {
     id: 101,
-    price: 4699,
+    price: 5169,
     codigoAyr: "10019469",
     title: "Ramal 45° PVC 63mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -995,7 +995,7 @@ export const products = [
   },
   {
     id: 102,
-    price: 11190,
+    price: 11890,
     codigoAyr: "10019465",
     title: "Ramal 45° PVC 110mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -1005,7 +1005,7 @@ export const products = [
   },
   {
     id: 103,
-    price: 1349,
+    price: 1529,
     codigoAyr: "10019474",
     title: "Ramal 90° PVC 40mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -1015,7 +1015,7 @@ export const products = [
   },
   {
     id: 104,
-    price: 1749,
+    price: 1979,
     codigoAyr: "10019475",
     title: "Ramal 90° PVC 50mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -1025,7 +1025,7 @@ export const products = [
   },
   {
     id: 105,
-    price: 4809,
+    price: 5289,
     codigoAyr: "10019476",
     title: "Ramal 90° PVC 63mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -1035,7 +1035,7 @@ export const products = [
   },
   {
     id: 106,
-    price: 8569,
+    price: 9079,
     codigoAyr: "10019473",
     title: "Ramal 90° PVC 110mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -1045,7 +1045,7 @@ export const products = [
   },
   {
     id: 109,
-    price: 1989,
+    price: 2249,
     codigoAyr: "10019487",
     title: "Sombrerete PVC 63mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -1055,7 +1055,7 @@ export const products = [
   },
   {
     id: 110,
-    price: 4249,
+    price: 4809,
     codigoAyr: "10019486",
     title: "Sombrerete PVC 110mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -1065,7 +1065,7 @@ export const products = [
   },
   {
     id: 111,
-    price: 722,
+    price: 817,
     codigoAyr: "10019491",
     title: "Tapa PVC 40mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -1075,7 +1075,7 @@ export const products = [
   },
   {
     id: 112,
-    price: 756,
+    price: 855,
     codigoAyr: "10019492",
     title: "Tapa PVC 50mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -1085,7 +1085,7 @@ export const products = [
   },
   {
     id: 113,
-    price: 1359,
+    price: 1539,
     codigoAyr: "10019494",
     title: "Tapa PVC 63mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -1095,7 +1095,7 @@ export const products = [
   },
   {
     id: 114,
-    price: 1499,
+    price: 1699,
     codigoAyr: "10022454",
     title: "Tapa PVC 110mm",
     description: "PVC BOSTICO, la solución ideal para sistemas de desagüe. Fabricado en PVC de alta calidad con espesor de 2.8 mm, garantizando resistencia y durabilidad en aplicaciones cloacales. Su diseño permite un flujo eficiente, minimizando obstrucciones y asegurando un rendimiento óptimo.",
@@ -1105,7 +1105,7 @@ export const products = [
   },
   {
     id: 115,
-    price: 3949,
+    price: 4139,
     codigoAyr: "10017109",
     title: "Acople de Compresión DUKE 1/2 Pulgada",
     description: "Eficiencia y durabilidad con el Acople Compresor DUKE. Diseñado para profesionales, ideal para trabajos de compresión exigentes. Asegura un ajuste perfecto y una operación sin fugas, aumentando la eficiencia de tu trabajo.",
@@ -1115,7 +1115,7 @@ export const products = [
   },
   {
     id: 116,
-    price: 4529,
+    price: 4759,
     codigoAyr: "10022897",
     title: "Acople de Compresión DUKE 3/4 Pulgada",
     description: "Eficiencia y durabilidad con el Acople Compresor DUKE. Diseñado para profesionales, ideal para trabajos de compresión exigentes. Asegura un ajuste perfecto y una operación sin fugas, aumentando la eficiencia de tu trabajo.",
@@ -1125,7 +1125,7 @@ export const products = [
   },
   {
     id: 117,
-    price: 6059,
+    price: 6369,
     codigoAyr: "10015777",
     title: "Acople de Compresión DUKE 1 Pulgada",
     description: "Eficiencia y durabilidad con el Acople Compresor DUKE. Diseñado para profesionales, ideal para trabajos de compresión exigentes. Asegura un ajuste perfecto y una operación sin fugas, aumentando la eficiencia de tu trabajo.",
@@ -1144,7 +1144,7 @@ export const products = [
   },
   {
     id: 119,
-    price: 351900,
+    price: 370900,
     codigoAyr: "10018643",
     title: "Rotomartillo Skil 1859 Mandril Mechas Cinceles Rotopercutor",
     description: "Rotomartillo SDS Plus 750W 2.1J Skil 1859. El Skil 1859 es un rotomartillo profesional diseñado para tareas exigentes. Equipado con un potente motor de 750W, ofrece gran versatilidad con tres modos de aplicación: perforación con impacto, perforación sin impacto y cincelado. Su diseño robusto y funcional lo hace ideal para profesionales que necesitan herramientas confiables y de alto rendimiento.",
@@ -1153,7 +1153,7 @@ export const products = [
   },
   {
     id: 120,
-    price: 137900,
+    price: 159900,
     codigoAyr: "10018633",
     title: "Rotomartillo Nebraska NEMERM26 800W",
     description: "Potencia, rendimiento y versatilidad en una sola herramienta. El rotomartillo Nebraska SDS Plus de 850W está diseñado para trabajos exigentes en concreto, mampostería, madera y metal, brindando perforaciones precisas y gran capacidad de impacto.",
@@ -1162,7 +1162,7 @@ export const products = [
   },
   {
     id: 121,
-    price: 128900,
+    price: 135900,
     codigoAyr: "10018642",
     title: "Lijadora Orbital Skil 7232 Negra 200W",
     description: "Lijadora orbital de palma eléctrica equipada con un potente motor de 200 Watts con bajo nivel de vibración. Fácil cambio de papel de lija con sistema de grapado, que permite cambiar el papel de lija sin rasgarlo. Interruptor sellado internamente, lo que dificulta la entrada de polvo dentro de la máquina para una mayor durabilidad.",
@@ -1171,7 +1171,7 @@ export const products = [
   },
   {
     id: 122,
-    price: 106900,
+    price: 111900,
     codigoAyr: "10022841",
     title: "Amoladora Angular Nebraska Nemea115850 115mm 850W",
     description: "La Amoladora Angular Nebraska Nemea115850 es una herramienta esencial para profesionales y aficionados al bricolaje que buscan calidad y rendimiento. Con un potente motor de 850W, esta amoladora angular permite realizar cortes precisos y eficientes gracias a su capacidad para discos de 115 mm. Su velocidad de vacío de 12.000 RPM asegura un acabado perfecto en cada proyecto. Diseñada con un gatillo paleta, ofrece un manejo cómodo y seguro, asegurando que puedas trabajar durante períodos prolongados sin fatiga.",
@@ -1189,7 +1189,7 @@ export const products = [
   },
   {
     id: 124,
-    price: 178900,
+    price: 188900,
     codigoAyr: "10015681",
     title: "Sierra Circular Nebraska Professional 1750W Nemesc10185",
     description: "Herramienta potente y precisa, ideal para cortes rectos en madera y trabajos de carpintería, construcción y mantenimiento. Su motor de alta potencia permite un rendimiento constante incluso en tareas exigentes.",
@@ -1198,7 +1198,7 @@ export const products = [
   },
   {
     id: 125,
-    price: 127900,
+    price: 139900,
     codigoAyr: "10018636",
     title: "Fresadora Router de Mano 6mm/1/4\" 650W Nemer012",
     description: "Fresadora Router de mano para uso profesional. Capacidad 1/4'' y 6mm (incluye ambas pinzas). Potencia: 650W. Agarre ergonómico para mayor precisión en los trabajos. Estructura reforzada que otorga mayor vida útil a la herramienta.",
@@ -1207,7 +1207,7 @@ export const products = [
   },
   {
     id: 126,
-    price: 122900,
+    price: 153900,
     codigoAyr: "10022760",
     title: "Taladro Percutor Atornillador Bosch GSB450RE 450W 10mm",
     description: "Convertite en un verdadero profesional con el taladro Percutor BOSCH GSB 450 RE, diseñado con un modelo compacto y robusto al mismo tiempo que hace más cómodo el trabajo. Cuenta con 450 watts de potencia y posee un resistente mandril en metal de alta calidad (10 mm). Con el taladro Percutor BOSCH GSB 450 podés elegir perforar con o sin percusión con el botón conmutador, además posee una tecla de doble bloqueo que facilita los trabajos continuados. ¡Súper cómodo!",
@@ -1234,7 +1234,7 @@ export const products = [
   },
   {
     id: 129,
-    price: 72790,
+    price: 76390,
     codigoAyr: "10017161",
     title: "Pistola de Calor Nebraska Nemepc2000 2000W",
     description: "La pistola de calor Nebraska NEMEPC2000 es una herramienta esencial para quienes buscan eficiencia y versatilidad en sus proyectos. Con una potencia de 2000W, permite alcanzar temperaturas que oscilan entre 380°C y 500°C, adaptándose a diversas aplicaciones, desde trabajos de bricolaje hasta tareas más complejas. Su diseño ergonómico y empuñadura antideslizante garantizan un manejo cómodo y seguro, incluso durante largas jornadas de trabajo. Incluye cuatro boquillas y un raspador, lo que la convierte en una opción completa para quienes requieren diferentes tipos de acabados y técnicas.",
@@ -1243,7 +1243,7 @@ export const products = [
   },
   {
     id: 130,
-    price: 130900,
+    price: 137900,
     codigoAyr: "10018640",
     title: "Sierra Caladora Skil 4380 380W Negro",
     description: "Sierra caladora Skil 4380 de 380 Watts. Cuenta con diseño ergonómico, amplio gatillo de accionamiento e interruptor de bloqueo apto para diestros y zurdos. El sistema de fijación de cuchillas opera mediante un tornillo tipo allen, complementado con un soporte y cursor robusto. La placa base permite la regulación de la inclinación hasta 45º hacia ambos lados, facilitando cortes precisos en ángulos de 15º, 30º y 45º.",
@@ -1252,7 +1252,7 @@ export const products = [
   },
   {
     id: 131,
-    price: 132900,
+    price: 139900,
     codigoAyr: "10018639",
     title: "Taladro Percusión Skil 6604jb 570W Mandril 10mm",
     description: "El Taladro de impacto Skil posee 570 Watts de potencia, es liviano y compacto. El mandril metálico de 1/2\" (13 milímetros) es robusto para las aplicaciones diarias. Su motor cuenta con rodamiento para mayor durabilidad. Posee interruptor de velocidad variable electrónico para realizar perforaciones y atornillados en diversos materiales, y es reversible para facilitar los desatornillados.",
@@ -1261,7 +1261,7 @@ export const products = [
   },
   {
     id: 132,
-    price: 117900,
+    price: 123900,
     codigoAyr: "10016623",
     title: "Sierra Caladora Nebraska NEMECA07550 550W",
     description: "Precisión y potencia en tus manos. Potencia de 550W para cortes precisos y eficientes. Velocidad variable no ajustable con rango de 600-2600 rpm para adaptarse a diferentes materiales y aplicaciones. Capacidad de corte de 65mm para manejar materiales de diferentes espesores. Diseño ergonómico para un manejo cómodo y seguro. Peso ligero de 1,5 kg para reducir la fatiga y mejorar la maniobrabilidad.",
@@ -1270,7 +1270,7 @@ export const products = [
   },
   {
     id: 133,
-    price: 262900,
+    price: 291900,
     codigoAyr: "10022726",
     title: "Soldadora Inverter 120A Laser Discovery 155 Roja",
     description: "La Soldadora Inverter 120A Laser Discovery 155 es una herramienta esencial para profesionales y aficionados de la soldadura. Diseñada con una tensión eléctrica monofásica de 220V y una frecuencia de 50Hz, ofrece una corriente de salida ajustable entre 30 y 120 A, ideal para trabajar con electrodos de hasta 1,6 mm. Su ciclo de servicio del 40% y eficiencia del 80% garantizan un rendimiento óptimo en cada proyecto. Con un peso ligero de solo 2,5 kg y dimensiones compactas de 10 cm de ancho, 22 cm de largo y 14 cm de alto, es fácil de transportar y almacenar. Además, cuenta con un grado de protección IP21S, asegurando durabilidad y resistencia.",
@@ -1279,7 +1279,7 @@ export const products = [
   },
   {
     id: 134,
-    price: 334900,
+    price: 372900,
     codigoAyr: "10022727",
     title: "Soldadora Inverter Laser MMA-160 Monofásica 160A",
     description: "La Soldadora Inverter 160A Laser Discovery 225 es una herramienta esencial para profesionales y aficionados de la soldadura. Diseñada con una tensión eléctrica monofásica de 220V y una frecuencia de 50Hz, ofrece una corriente de salida ajustable entre 30 y 160 A, ideal para trabajar con electrodos de hasta 3.25 mm. Su ciclo de servicio del 40% y eficiencia del 80% garantizan un rendimiento óptimo en cada proyecto.",
@@ -1288,7 +1288,7 @@ export const products = [
   },
   {
     id: 135,
-    price: 20790,
+    price: 24190,
     codigoAyr: "10022995",
     title: "Calefón Eléctrico Diluvio 20L Plástico Negro 1.1Kw",
     description: "El Calentador Calefón Eléctrico Plástico 20l Diluvio Eco Negro es la solución ideal para quienes buscan comodidad y eficiencia en su hogar. Diseñado para colgar, este modelo de 20 litros ofrece un rendimiento óptimo en espacios reducidos, permitiendo disfrutar de duchas cálidas sin complicaciones. Su construcción en plástico garantiza durabilidad y resistencia, adaptándose a diferentes estilos de baño. Con un solo nivel de temperatura, este calefón es fácil de usar, brindando agua caliente de manera rápida y efectiva.",
@@ -1306,7 +1306,7 @@ export const products = [
   },
   {
     id: 137,
-    price: 257900,
+    price: 270900,
     codigoAyr: "10023058",
     title: "Llave de Impacto a Batería 20V Brushless Ingco 500Nm",
     description: "¡Potencia sin límites con la Llave de Impacto Inalámbrica INGCO 500Nm! Esta bestia inalámbrica te brinda la potencia que necesitas para afrontar cualquier desafío con la máxima libertad. Sentí la adrenalina de dominar cada tornillo, tuerca o perno con su impresionante torque de 500Nm. Su motor brushless te garantiza un rendimiento superior, mayor durabilidad y una vida útil más larga. Incluye 3 tubos. ¡Olvidate de las limitaciones y llevá tus proyectos al siguiente nivel!",
@@ -1372,7 +1372,7 @@ export const products = [
   },
   {
     id: 144,
-    price: 243900,
+    price: 255900,
     codigoAyr: "10016639",
     title: "Hidrolavadora Nebraska Nemehl1200 1200W",
     description: "La Hidrolavadora Nemehl1200 de Nebraska es la herramienta ideal para mantener la limpieza de tus vehículos, hogares y diversas superficies. Con una potente potencia de 1200W y una presión máxima de 90 bar, permite eliminar la suciedad más difícil de manera eficiente. Su caudal nominal de 5 L/min garantiza un lavado efectivo sin gastar agua innecesariamente. Gracias a su sistema Auto-Stop, se optimiza el consumo energético y se alarga la vida útil del equipo. Con un peso de solo 5,2 kg, es fácil de transportar y guardar. Frecuencia 50-60Hz.",
@@ -1381,7 +1381,7 @@ export const products = [
   },
   {
     id: 145,
-    price: 93990,
+    price: 104900,
     codigoAyr: "10018635",
     title: "Lijadora Orbital Nebraska Nemelo10170 170W",
     description: "La lijadora de palma orbital es una herramienta eléctrica diseñada para el acabado de superficies mediante un movimiento vibratorio. El equipo opera con un motor de 170W que alcanza una velocidad en vacío de 14.000 rpm. Su sistema de propulsión emplea tecnología con escobillas y se alimenta mediante conexión a corriente doméstica a una frecuencia de 50Hz.",
@@ -1589,7 +1589,7 @@ export const products = [
   },
   {
     id: 166,
-    price: 19990,
+    price: 22890,
     codigoAyr: "10019603",
     title: "Caño Tubo PPN 1 x 6 Mtrs",
     description: "Los accesorios de polipropileno (PPN) son componentes plásticos roscados diseñados para el armado de sistemas de distribución de agua fría y caliente en redes domiciliarias e industriales. Se caracterizan por su alta resistencia, durabilidad, excelente acabado interno que evita incrustaciones de sarro, y su sistema de unión a rosca que permite un ensamblado firme sin necesidad de soldaduras. Caños y tuberías tricapa de alta resistencia.",
@@ -1599,7 +1599,7 @@ export const products = [
   },
   {
     id: 167,
-    price: 9209,
+    price: 10490,
     codigoAyr: "10019604",
     title: "Caño Tubo PPN 1/2 x 6 Mtrs",
     description: "Los accesorios de polipropileno (PPN) son componentes plásticos roscados diseñados para el armado de sistemas de distribución de agua fría y caliente en redes domiciliarias e industriales. Se caracterizan por su alta resistencia, durabilidad, excelente acabado interno que evita incrustaciones de sarro, y su sistema de unión a rosca que permite un ensamblado firme sin necesidad de soldaduras. Caños y tuberías tricapa de alta resistencia.",
@@ -1609,7 +1609,7 @@ export const products = [
   },
   {
     id: 168,
-    price: 13390,
+    price: 15390,
     codigoAyr: "10019605",
     title: "Caño Tubo PPN 3/4 x 6 Mtrs",
     description: "Los accesorios de polipropileno (PPN) son componentes plásticos roscados diseñados para el armado de sistemas de distribución de agua fría y caliente en redes domiciliarias e industriales. Se caracterizan por su alta resistencia, durabilidad, excelente acabado interno que evita incrustaciones de sarro, y su sistema de unión a rosca que permite un ensamblado firme sin necesidad de soldaduras. Caños y tuberías tricapa de alta resistencia.",
@@ -1879,7 +1879,7 @@ export const products = [
   },
   {
     id: 195,
-    price: 8369,
+    price: 8789,
     codigoAyr: "10019690",
     title: "Caño Tubo Termofusión 20",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -1889,7 +1889,7 @@ export const products = [
   },
   {
     id: 196,
-    price: 12590,
+    price: 13190,
     codigoAyr: "10019691",
     title: "Caño Tubo Termofusión 25",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -1899,7 +1899,7 @@ export const products = [
   },
   {
     id: 197,
-    price: 20390,
+    price: 21490,
     codigoAyr: "10019692",
     title: "Caño Tubo Termofusión 32",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -1909,7 +1909,7 @@ export const products = [
   },
   {
     id: 198,
-    price: 3249,
+    price: 3419,
     codigoAyr: "10019606",
     title: "Codo Rosca H 20 x 1/2 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -1919,7 +1919,7 @@ export const products = [
   },
   {
     id: 199,
-    price: 5469,
+    price: 5759,
     codigoAyr: "10022895",
     title: "Codo Rosca H 20 x 3/4 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -1929,7 +1929,7 @@ export const products = [
   },
   {
     id: 200,
-    price: 4479,
+    price: 4699,
     codigoAyr: "10019608",
     title: "Codo Rosca H 25 x 1/2 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -1939,7 +1939,7 @@ export const products = [
   },
   {
     id: 201,
-    price: 4559,
+    price: 4789,
     codigoAyr: "10019609",
     title: "Codo Rosca H 25 x 3/4 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -1949,7 +1949,7 @@ export const products = [
   },
   {
     id: 202,
-    price: 8609,
+    price: 9039,
     codigoAyr: "10019611",
     title: "Codo Rosca H 32 x 1 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -1959,7 +1959,7 @@ export const products = [
   },
   {
     id: 203,
-    price: 7469,
+    price: 7849,
     codigoAyr: "10019610",
     title: "Codo Rosca H 32 x 3/4 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -1969,7 +1969,7 @@ export const products = [
   },
   {
     id: 204,
-    price: 4479,
+    price: 4699,
     codigoAyr: "10019612",
     title: "Codo Rosca M 20 x 1/2 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -1979,7 +1979,7 @@ export const products = [
   },
   {
     id: 206,
-    price: 4479,
+    price: 4699,
     codigoAyr: "10019608",
     title: "Codo Rosca M 25 x 1/2 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -1989,7 +1989,7 @@ export const products = [
   },
   {
     id: 207,
-    price: 4559,
+    price: 4789,
     codigoAyr: "10019609",
     title: "Codo Rosca M 25 x 3/4 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -1999,7 +1999,7 @@ export const products = [
   },
   {
     id: 208,
-    price: 9769,
+    price: 10190,
     codigoAyr: "10019617",
     title: "Codo Rosca M 32 x 1 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2009,7 +2009,7 @@ export const products = [
   },
   {
     id: 209,
-    price: 9279,
+    price: 9749,
     codigoAyr: "10019616",
     title: "Codo Rosca M 32 x 3/4 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2019,7 +2019,7 @@ export const products = [
   },
   {
     id: 210,
-    price: 318,
+    price: 334,
     codigoAyr: "10019657",
     title: "Cupla Normal 20 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2029,7 +2029,7 @@ export const products = [
   },
   {
     id: 211,
-    price: 514,
+    price: 540,
     codigoAyr: "10019659",
     title: "Cupla Normal 25 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2039,7 +2039,7 @@ export const products = [
   },
   {
     id: 212,
-    price: 726,
+    price: 762,
     codigoAyr: "10019661",
     title: "Cupla Normal 32 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2049,7 +2049,7 @@ export const products = [
   },
   {
     id: 213,
-    price: 1039,
+    price: 1089,
     codigoAyr: "10020080",
     title: "Cupla Red. Normal 20 x 32 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2079,7 +2079,7 @@ export const products = [
   },
   {
     id: 216,
-    price: 3129,
+    price: 3289,
     codigoAyr: "10019618",
     title: "Cupla Rosca H 20 x 1/2 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2089,7 +2089,7 @@ export const products = [
   },
   {
     id: 218,
-    price: 3659,
+    price: 3839,
     codigoAyr: "10019621",
     title: "Cupla Rosca H 25 x 1/2 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2099,7 +2099,7 @@ export const products = [
   },
   {
     id: 219,
-    price: 4559,
+    price: 4789,
     codigoAyr: "10019622",
     title: "Cupla Rosca H 25 x 3/4 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2109,7 +2109,7 @@ export const products = [
   },
   {
     id: 220,
-    price: 8139,
+    price: 8549,
     codigoAyr: "10019624",
     title: "Cupla Rosca H 32 x 1 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2119,7 +2119,7 @@ export const products = [
   },
   {
     id: 221,
-    price: 3909,
+    price: 4099,
     codigoAyr: "10019625",
     title: "Cupla Rosca M 20 x 1/2 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2129,7 +2129,7 @@ export const products = [
   },
   {
     id: 223,
-    price: 4309,
+    price: 4529,
     codigoAyr: "10019627",
     title: "Cupla Rosca M 25 x 1/2 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2139,7 +2139,7 @@ export const products = [
   },
   {
     id: 224,
-    price: 5049,
+    price: 5299,
     codigoAyr: "10019628",
     title: "Cupla Rosca M 25 x 3/4 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2149,7 +2149,7 @@ export const products = [
   },
   {
     id: 225,
-    price: 8709,
+    price: 9149,
     codigoAyr: "10019629",
     title: "Cupla Rosca M 32 x 3/4 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2159,7 +2159,7 @@ export const products = [
   },
   {
     id: 226,
-    price: 449,
+    price: 471,
     codigoAyr: "10019645",
     title: "Codo 45° 20 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2169,7 +2169,7 @@ export const products = [
   },
   {
     id: 227,
-    price: 717,
+    price: 754,
     codigoAyr: "10019646",
     title: "Codo 45° 25 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2179,7 +2179,7 @@ export const products = [
   },
   {
     id: 228,
-    price: 1339,
+    price: 1409,
     codigoAyr: "10019647",
     title: "Codo 45° 32 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2189,7 +2189,7 @@ export const products = [
   },
   {
     id: 229,
-    price: 408,
+    price: 428,
     codigoAyr: "10019648",
     title: "Codo Normal 20 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2199,7 +2199,7 @@ export const products = [
   },
   {
     id: 230,
-    price: 640,
+    price: 672,
     codigoAyr: "10019650",
     title: "Codo Normal 25 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2209,7 +2209,7 @@ export const products = [
   },
   {
     id: 231,
-    price: 1099,
+    price: 1149,
     codigoAyr: "10019652",
     title: "Codo Normal 32 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2219,7 +2219,7 @@ export const products = [
   },
   {
     id: 232,
-    price: 1989,
+    price: 2089,
     codigoAyr: "10019666",
     title: "Sobrepaso Normal 20 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2229,7 +2229,7 @@ export const products = [
   },
   {
     id: 233,
-    price: 2869,
+    price: 3009,
     codigoAyr: "10019667",
     title: "Sobrepaso Normal 25 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2239,7 +2239,7 @@ export const products = [
   },
   {
     id: 234,
-    price: 4479,
+    price: 4699,
     codigoAyr: "10019668",
     title: "Sobrepaso Normal 32 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2249,7 +2249,7 @@ export const products = [
   },
   {
     id: 235,
-    price: 652,
+    price: 684,
     codigoAyr: "10019672",
     title: "TEE Normal 20 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2259,7 +2259,7 @@ export const products = [
   },
   {
     id: 236,
-    price: 1099,
+    price: 1149,
     codigoAyr: "10019674",
     title: "TEE Normal 25 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2269,7 +2269,7 @@ export const products = [
   },
   {
     id: 237,
-    price: 1669,
+    price: 1749,
     codigoAyr: "10019676",
     title: "TEE Normal 32 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2279,7 +2279,7 @@ export const products = [
   },
   {
     id: 238,
-    price: 4269,
+    price: 4489,
     codigoAyr: "10019631",
     title: "TEE RH 20 x 1/2 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2289,7 +2289,7 @@ export const products = [
   },
   {
     id: 239,
-    price: 6589,
+    price: 6929,
     codigoAyr: "10019634",
     title: "TEE RH 25 x 3/4 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2299,7 +2299,7 @@ export const products = [
   },
   {
     id: 240,
-    price: 5129,
+    price: 5379,
     codigoAyr: "10019637",
     title: "TEE RM 20 x 1/2 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2309,7 +2309,7 @@ export const products = [
   },
   {
     id: 241,
-    price: 7329,
+    price: 7689,
     codigoAyr: "10019639",
     title: "TEE RM 25 x 3/4 Termofusión",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2319,7 +2319,7 @@ export const products = [
   },
   {
     id: 242,
-    price: 1599,
+    price: 1679,
     codigoAyr: "10019678",
     title: "Unión Doble Normal 20",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2329,7 +2329,7 @@ export const products = [
   },
   {
     id: 243,
-    price: 2209,
+    price: 2319,
     codigoAyr: "10019679",
     title: "Unión Doble Normal 25",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2339,7 +2339,7 @@ export const products = [
   },
   {
     id: 244,
-    price: 3739,
+    price: 3929,
     codigoAyr: "10019680",
     title: "Unión Doble Normal 32",
     description: "Los accesorios de termofusión son componentes de polipropileno diseñados para instalaciones de agua fría y caliente mediante soldadura por fusión térmica: caños y accesorios se funden entre sí con calor, logrando una unión monolítica, totalmente hermética y sin roscas que puedan perder. Ideales para redes domiciliarias e industriales que requieren alta resistencia a la presión y a la temperatura.",
@@ -2349,7 +2349,7 @@ export const products = [
   },
   {
     id: 245,
-    price: 6689,
+    price: 7019,
     codigoAyr: "10020884",
     title: "Boquillas Termofusión 20",
     description: "Accesorios y herramientas complementarias para instalaciones de plomería domiciliaria e industrial: llaves de paso, válvulas, canillas, sopapas y herramientas de corte y roscado. Fabricados con materiales de calidad para garantizar durabilidad, hermeticidad y un correcto funcionamiento en cada instalación.",
@@ -2359,7 +2359,7 @@ export const products = [
   },
   {
     id: 246,
-    price: 9019,
+    price: 9469,
     codigoAyr: "10020885",
     title: "Boquillas Termofusión 25",
     description: "Accesorios y herramientas complementarias para instalaciones de plomería domiciliaria e industrial: llaves de paso, válvulas, canillas, sopapas y herramientas de corte y roscado. Fabricados con materiales de calidad para garantizar durabilidad, hermeticidad y un correcto funcionamiento en cada instalación.",
@@ -2369,7 +2369,7 @@ export const products = [
   },
   {
     id: 247,
-    price: 11990,
+    price: 12590,
     codigoAyr: "10020886",
     title: "Boquillas Termofusión 32",
     description: "Accesorios y herramientas complementarias para instalaciones de plomería domiciliaria e industrial: llaves de paso, válvulas, canillas, sopapas y herramientas de corte y roscado. Fabricados con materiales de calidad para garantizar durabilidad, hermeticidad y un correcto funcionamiento en cada instalación.",
@@ -2379,7 +2379,7 @@ export const products = [
   },
   {
     id: 248,
-    price: 9279,
+    price: 9549,
     codigoAyr: "10019401",
     title: "Canilla 1/2 Metal",
     description: "Accesorios y herramientas complementarias para instalaciones de plomería domiciliaria e industrial: llaves de paso, válvulas, canillas, sopapas y herramientas de corte y roscado. Fabricados con materiales de calidad para garantizar durabilidad, hermeticidad y un correcto funcionamiento en cada instalación.",
@@ -2389,7 +2389,7 @@ export const products = [
   },
   {
     id: 249,
-    price: 13890,
+    price: 14290,
     codigoAyr: "10019402",
     title: "Canilla 3/4 Metal",
     description: "Accesorios y herramientas complementarias para instalaciones de plomería domiciliaria e industrial: llaves de paso, válvulas, canillas, sopapas y herramientas de corte y roscado. Fabricados con materiales de calidad para garantizar durabilidad, hermeticidad y un correcto funcionamiento en cada instalación.",
@@ -2399,7 +2399,7 @@ export const products = [
   },
   {
     id: 250,
-    price: 4059,
+    price: 4259,
     codigoAyr: "10022883",
     title: "Canilla Duke 1/2 Medio Giro",
     description: "Accesorios y herramientas complementarias para instalaciones de plomería domiciliaria e industrial: llaves de paso, válvulas, canillas, sopapas y herramientas de corte y roscado. Fabricados con materiales de calidad para garantizar durabilidad, hermeticidad y un correcto funcionamiento en cada instalación.",
@@ -2409,7 +2409,7 @@ export const products = [
   },
   {
     id: 251,
-    price: 5299,
+    price: 5569,
     codigoAyr: "10022891",
     title: "Canilla Duke 3/4 Medio Giro",
     description: "Accesorios y herramientas complementarias para instalaciones de plomería domiciliaria e industrial: llaves de paso, válvulas, canillas, sopapas y herramientas de corte y roscado. Fabricados con materiales de calidad para garantizar durabilidad, hermeticidad y un correcto funcionamiento en cada instalación.",
@@ -2419,7 +2419,7 @@ export const products = [
   },
   {
     id: 252,
-    price: 3399,
+    price: 3559,
     codigoAyr: "10015718",
     title: "Corrugado Flexible 40/50 Duke",
     description: "Accesorios y herramientas complementarias para instalaciones de plomería domiciliaria e industrial: llaves de paso, válvulas, canillas, sopapas y herramientas de corte y roscado. Fabricados con materiales de calidad para garantizar durabilidad, hermeticidad y un correcto funcionamiento en cada instalación.",
@@ -2429,7 +2429,7 @@ export const products = [
   },
   {
     id: 253,
-    price: 18690,
+    price: 19590,
     codigoAyr: "10020476",
     title: "Llave de Paso Campana 20",
     description: "Accesorios y herramientas complementarias para instalaciones de plomería domiciliaria e industrial: llaves de paso, válvulas, canillas, sopapas y herramientas de corte y roscado. Fabricados con materiales de calidad para garantizar durabilidad, hermeticidad y un correcto funcionamiento en cada instalación.",
@@ -2439,7 +2439,7 @@ export const products = [
   },
   {
     id: 254,
-    price: 20690,
+    price: 21790,
     codigoAyr: "10020478",
     title: "Llave de Paso Campana 25",
     description: "Accesorios y herramientas complementarias para instalaciones de plomería domiciliaria e industrial: llaves de paso, válvulas, canillas, sopapas y herramientas de corte y roscado. Fabricados con materiales de calidad para garantizar durabilidad, hermeticidad y un correcto funcionamiento en cada instalación.",
@@ -2449,7 +2449,7 @@ export const products = [
   },
   {
     id: 255,
-    price: 6769,
+    price: 7099,
     codigoAyr: "10020457",
     title: "Llave de Paso Duke Normal 20 Termofusión",
     description: "Accesorios y herramientas complementarias para instalaciones de plomería domiciliaria e industrial: llaves de paso, válvulas, canillas, sopapas y herramientas de corte y roscado. Fabricados con materiales de calidad para garantizar durabilidad, hermeticidad y un correcto funcionamiento en cada instalación.",
@@ -2459,7 +2459,7 @@ export const products = [
   },
   {
     id: 256,
-    price: 8489,
+    price: 8919,
     codigoAyr: "10020458",
     title: "Llave de Paso Duke Normal 25 Termofusión",
     description: "Accesorios y herramientas complementarias para instalaciones de plomería domiciliaria e industrial: llaves de paso, válvulas, canillas, sopapas y herramientas de corte y roscado. Fabricados con materiales de calidad para garantizar durabilidad, hermeticidad y un correcto funcionamiento en cada instalación.",
@@ -2469,7 +2469,7 @@ export const products = [
   },
   {
     id: 257,
-    price: 11790,
+    price: 12390,
     codigoAyr: "10020459",
     title: "Llave de Paso Duke Normal 32 Termofusión",
     description: "Accesorios y herramientas complementarias para instalaciones de plomería domiciliaria e industrial: llaves de paso, válvulas, canillas, sopapas y herramientas de corte y roscado. Fabricados con materiales de calidad para garantizar durabilidad, hermeticidad y un correcto funcionamiento en cada instalación.",
@@ -2479,7 +2479,7 @@ export const products = [
   },
   {
     id: 258,
-    price: 5099,
+    price: 5349,
     codigoAyr: "10019289",
     title: "Sopapa Duke 40",
     description: "Accesorios y herramientas complementarias para instalaciones de plomería domiciliaria e industrial: llaves de paso, válvulas, canillas, sopapas y herramientas de corte y roscado. Fabricados con materiales de calidad para garantizar durabilidad, hermeticidad y un correcto funcionamiento en cada instalación.",
@@ -2489,7 +2489,7 @@ export const products = [
   },
   {
     id: 259,
-    price: 6169,
+    price: 6479,
     codigoAyr: "10020450",
     title: "Sopapa Duke 50",
     description: "Accesorios y herramientas complementarias para instalaciones de plomería domiciliaria e industrial: llaves de paso, válvulas, canillas, sopapas y herramientas de corte y roscado. Fabricados con materiales de calidad para garantizar durabilidad, hermeticidad y un correcto funcionamiento en cada instalación.",
@@ -2519,7 +2519,7 @@ export const products = [
   },
   {
     id: 262,
-    price: 14190,
+    price: 14590,
     codigoAyr: "10022892",
     title: "Válvula Esférica 1 Metal",
     description: "Accesorios y herramientas complementarias para instalaciones de plomería domiciliaria e industrial: llaves de paso, válvulas, canillas, sopapas y herramientas de corte y roscado. Fabricados con materiales de calidad para garantizar durabilidad, hermeticidad y un correcto funcionamiento en cada instalación.",
@@ -2529,7 +2529,7 @@ export const products = [
   },
   {
     id: 263,
-    price: 6229,
+    price: 6419,
     codigoAyr: "10022893",
     title: "Válvula Esférica 1/2 Metal",
     description: "Accesorios y herramientas complementarias para instalaciones de plomería domiciliaria e industrial: llaves de paso, válvulas, canillas, sopapas y herramientas de corte y roscado. Fabricados con materiales de calidad para garantizar durabilidad, hermeticidad y un correcto funcionamiento en cada instalación.",
@@ -2539,7 +2539,7 @@ export const products = [
   },
   {
     id: 264,
-    price: 8549,
+    price: 8809,
     codigoAyr: "10022894",
     title: "Válvula Esférica 3/4 Metal",
     description: "Accesorios y herramientas complementarias para instalaciones de plomería domiciliaria e industrial: llaves de paso, válvulas, canillas, sopapas y herramientas de corte y roscado. Fabricados con materiales de calidad para garantizar durabilidad, hermeticidad y un correcto funcionamiento en cada instalación.",
@@ -2549,7 +2549,7 @@ export const products = [
   },
   {
     id: 265,
-    price: 5459,
+    price: 5739,
     codigoAyr: "10021641",
     title: "Válvula Llave de Paso Duke 1/2",
     description: "Accesorios y herramientas complementarias para instalaciones de plomería domiciliaria e industrial: llaves de paso, válvulas, canillas, sopapas y herramientas de corte y roscado. Fabricados con materiales de calidad para garantizar durabilidad, hermeticidad y un correcto funcionamiento en cada instalación.",
@@ -2559,7 +2559,7 @@ export const products = [
   },
   {
     id: 266,
-    price: 9990,
+    price: 10490,
     codigoAyr: "10021643",
     title: "Válvula Llave de Paso Duke 1",
     description: "Accesorios y herramientas complementarias para instalaciones de plomería domiciliaria e industrial: llaves de paso, válvulas, canillas, sopapas y herramientas de corte y roscado. Fabricados con materiales de calidad para garantizar durabilidad, hermeticidad y un correcto funcionamiento en cada instalación.",
@@ -2569,7 +2569,7 @@ export const products = [
   },
   {
     id: 267,
-    price: 6659,
+    price: 6989,
     codigoAyr: "10021642",
     title: "Válvula Llave de Paso Duke 3/4",
     description: "Accesorios y herramientas complementarias para instalaciones de plomería domiciliaria e industrial: llaves de paso, válvulas, canillas, sopapas y herramientas de corte y roscado. Fabricados con materiales de calidad para garantizar durabilidad, hermeticidad y un correcto funcionamiento en cada instalación.",
@@ -2611,7 +2611,7 @@ export const products = [
   },
   {
     id: 271,
-    price: 416,
+    price: 437,
     codigoAyr: "10021692",
     title: "Tornillo Hex Mecha 14x1 1/2",
     description: "Tornillo autoperforante cabeza hexagonal con mecha, ideal para fijar chapa sobre estructuras metálicas. Incluye arandela de EPDM para sellado hermético.",
@@ -2764,7 +2764,7 @@ export const products = [
   },
   {
     id: 286,
-    price: 2789,
+    price: 3069,
     codigoAyr: "10016889",
     title: "Trampa Laucha de Madera Mata-Rat",
     description: "Trampa de madera para lauchas y ratones, mecanismo de resorte de accion rapida y reutilizable.",
