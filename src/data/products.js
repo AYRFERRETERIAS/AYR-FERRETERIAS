@@ -281,7 +281,7 @@ export const products = [
   },            
   {
     id: 29,
-    price: 7079,
+    price: 6939,
     codigoAyr: "10018938",
     title: "Aerosoles Pintura kuwait convertidor 3-1 225cm3",
     description: "Protege contra la corrosión, neutraliza el óxido existente y otorga terminación estética en un solo paso.",
@@ -291,7 +291,7 @@ export const products = [
   },
   {
     id: 30,
-    price: 13290,
+    price: 12990,
     codigoAyr: "10018960",
     title: "Aerosoles Pintura kuwait fluo 225cm3",
     description: "Protege contra la corrosión, neutraliza el óxido existente y otorga terminación estética en un solo paso.",
@@ -301,7 +301,7 @@ export const products = [
   },
   {
     id: 31,
-    price: 10790,
+    price: 10490,
     codigoAyr: "10018965",
     title: "Aerosoles Pintura kuwait Metalizado 225cm3",
     description: "Protege contra la corrosión, neutraliza el óxido existente y otorga terminación estética en un solo paso.",
